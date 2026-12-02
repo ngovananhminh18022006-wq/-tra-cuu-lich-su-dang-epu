@@ -1,0 +1,21 @@
+# Ứng dụng Tra cứu Lịch sử Đảng - EPU
+
+Ứng dụng tìm kiếm 336 câu hỏi trích từ file Word người dùng cung cấp.
+
+## Chạy thử trên máy tính
+Mở `index.html` bằng trình duyệt.
+
+## Cài trên iPhone và dùng offline
+Để cài như ứng dụng PWA có biểu tượng và hỗ trợ offline, website cần được đưa lên một địa chỉ HTTPS (ví dụ GitHub Pages):
+1. Tạo tài khoản GitHub nếu chưa có.
+2. Tạo repository mới, ví dụ `tra-cuu-epu`.
+3. Tải toàn bộ 5 file trong thư mục này lên repository: `index.html`, `manifest.webmanifest`, `sw.js`, `icon-192.png`, `icon-512.png`.
+4. Vào Settings → Pages → Deploy from a branch → chọn `main` và `/root`, rồi Save.
+5. Mở đường dẫn GitHub Pages được cấp bằng Safari trên iPhone.
+6. Chọn nút Chia sẻ → Thêm vào MH chính (Add to Home Screen).
+7. Mở ứng dụng khi còn mạng một lần để tải bộ câu hỏi và cache. Sau đó có thể tra cứu offline.
+
+Lưu ý:
+- Khi cài đặt, hãy mở ứng dụng ít nhất một lần khi có Internet để cache ứng dụng.
+- File gốc đánh dấu đáp án bằng màu. Có 6 câu trong tài liệu không thấy đáp án được đánh dấu; ứng dụng vẫn hiển thị đầy đủ lựa chọn và báo chưa xác định.
+- Nội dung câu hỏi và đáp án được giữ theo tài liệu nguồn; không tự bổ sung đáp án cho các câu chưa đánh dấu.
